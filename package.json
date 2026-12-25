@@ -1,0 +1,10 @@
+{
+  "name": "news-rag-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Remote MCP server for RSS/Atom/JSON feed parsing, feed aggregation, site feed discovery, article intelligence, and URL-to-Markdown RAG extraction.",
+  "scripts": {
+    "test": "node --test tests/mcp.test.mjs"
+  }
+}

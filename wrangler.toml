@@ -1,0 +1,12 @@
+name = "news-rag-mcp"
+main = "src/worker.js"
+compatibility_date = "2025-12-01"
+workers_dev = true
+
+[[services]]
+binding = "NEWS_FEED_API"
+service = "news-feed-intel-api"
+
+[[services]]
+binding = "LLM_MARKDOWN_API"
+service = "llm-markdown-extractor-api"

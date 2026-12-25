@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.workers.minjae-nova.news-rag-mcp/news-rag",
+  "title": "News, RSS/Atom & RAG Markdown",
+  "description": "Parse RSS/Atom feeds, aggregate news, extract articles, and convert pages to RAG Markdown.",
+  "repository": {
+    "url": "https://github.com/matkang/news-rag-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://rapidapi.com/user/minjaenova",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://news-rag-mcp.minjae-nova.workers.dev/mcp"
+    }
+  ]
+}
